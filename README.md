@@ -1,4 +1,4 @@
-# Lab 4 · Relevance feedback con la regla de Rocchio (PRF)
+# Pseudo-relevance feedback con la regla de Rocchio (PRF)
 
 Notebook: `04cranfield-rocchio.ipynb`
 
